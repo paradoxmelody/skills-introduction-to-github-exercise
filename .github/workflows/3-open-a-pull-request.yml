@@ -38,6 +38,7 @@ jobs:
     env:
       ISSUE_REPOSITORY: ${{ github.repository }}
       ISSUE_NUMBER: ${{ needs.find_exercise.outputs.issue-number }}
+      NODE_OPTIONS: --use-system-ca
 
     steps:
       - name: Checkout
